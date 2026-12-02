@@ -1,0 +1,4 @@
+interface:
+  display_name: "iSHIFTx Program Setup"
+  short_description: "Turn program documents into verified iSHIFTx setups"
+  default_prompt: "Use $ishiftx-program-setup to read my program document, inspect my iSHIFTx organization in Chrome, and prepare a setup plan."
