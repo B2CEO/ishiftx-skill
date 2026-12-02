@@ -4,7 +4,7 @@ Bring a program document. Have AI extract the requirements, plan the configurati
 
 For admins and program managers running workshops, accelerators, training programs, and other cohort-based programs. The workflow adapts to your document; it does not assume a particular event, question count, or selection process.
 
-**[Download the installable skill ZIP](https://github.com/B2CEO/ishiftx-skill/raw/refs/heads/main/dist/ishiftx-program-setup.zip)** · [Read the skill](skills/ishiftx-program-setup/SKILL.md) · [Advanced installation](INSTALL.md)
+**[Download the installable skill ZIP](https://github.com/B2CEO/ishiftx-skill/releases/download/v1.2.0/ishiftx-program-setup.zip)** · [Read the skill](skills/ishiftx-program-setup/SKILL.md) · [Advanced installation](INSTALL.md)
 
 Package version **1.2.0**. Installation instructions checked **December 2, 2026**. Product capabilities depend on your plan, workspace permissions, and current rollout.
 
@@ -101,7 +101,7 @@ The usual destination is `~/.codex/skills/ishiftx-program-setup`, or the `skills
 
 ## ZIP layout and manual setup
 
-Use **dist/ishiftx-program-setup.zip** for skill uploads, not GitHub's whole-repository ZIP. It contains:
+Use the **ishiftx-program-setup.zip** release asset for skill uploads, not GitHub's whole-repository source ZIP. It contains:
 
 ```text
 ishiftx-program-setup/
