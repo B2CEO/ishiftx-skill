@@ -8,7 +8,7 @@ A generic workflow for turning a program document into a reviewed, verified setu
 
 Follow the product-specific steps in the [repository README](https://github.com/B2CEO/ishiftx-skill#install-in-chatgpt). It covers skill upload, browser connection, and local Codex installation.
 
-Use the [packaged skill ZIP](https://github.com/B2CEO/ishiftx-skill/releases/download/v1.2.0/ishiftx-program-setup.zip) for upload interfaces. It contains one ishiftx-program-setup folder with SKILL.md and supporting resources. Installing the skill does not install a Chrome extension, sign into iSHIFTx, or grant organization permissions.
+Use the [packaged skill ZIP](https://github.com/B2CEO/ishiftx-skill/raw/refs/heads/main/dist/ishiftx-program-setup.zip) for upload interfaces. It contains one ishiftx-program-setup folder with SKILL.md and supporting resources. Installing the skill does not install a Chrome extension, sign into iSHIFTx, or grant organization permissions.
 
 ## Start with a program document
 
