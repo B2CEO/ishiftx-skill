@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+# Keep private per-program work outside this repository.
+private/
+outputs/
+recordings/
+screenshots/
+*.csv
+*.xlsx
+*.docx
+*.pdf
+*.mov
+*.mp4
+*.zip
+
+# Publish only the sanitized installable skill archive.
+!dist/ishiftx-program-setup.zip
