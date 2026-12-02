@@ -1,6 +1,6 @@
 # Additional installation details
 
-For **ChatGPT and Claude**, use the product-specific steps in the [README](README.md). This page describes the local Codex installer and manual fallback. The upload archive is [dist/ishiftx-program-setup.zip](dist/ishiftx-program-setup.zip).
+For **ChatGPT and Claude**, use the product-specific steps in the [README](README.md). This page describes the local Codex installer and manual fallback. Download the [installable skill ZIP](https://github.com/B2CEO/ishiftx-skill/releases/download/v1.2.0/ishiftx-program-setup.zip) from GitHub Releases.
 
 Target repository: `B2CEO/ishiftx-skill`
 Skill directory: `skills/ishiftx-program-setup`
